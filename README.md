@@ -1,6 +1,6 @@
 # 🌬️ Breeze Discord Bot
 
-**Breeze** is a private, security-focused Discord bot designed to protect servers from raids, unauthorized changes, and malicious activity — while also offering basic music playback for everyday use.
+**Breeze** is a public, security-focused Discord bot designed to protect servers from raids, unauthorized changes, and malicious activity — while also offering basic music playback for everyday use. [invite](https://discord.com/oauth2/authorize?client_id=1449421585080516680)
 
 > 🚫 **Closed Source Project**  
 > Breeze is **not open-source**. The source code is private and proprietary.
